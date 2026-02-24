@@ -101,7 +101,7 @@ export default function Home() {
               transition={{ duration: 0.5, delay: 0.2 }}
               className="text-4xl md:text-6xl font-bold tracking-tighter text-neutral-900 dark:text-white"
             >
-              epoQ<span className="text-neutral-400 dark:text-neutral-600">.</span>
+              Daemons<span className="text-neutral-400 dark:text-neutral-600">.</span>
             </motion.div>
           </motion.div>
         )}
@@ -120,7 +120,7 @@ export default function Home() {
             onClick={scrollToTop}
             className="text-xl font-bold text-neutral-900 dark:text-white tracking-tighter hover:opacity-70 transition-opacity focus:outline-none shrink-0"
           >
-            epoQ<span className="text-neutral-400 dark:text-neutral-500">.</span>
+            Daemons<span className="text-neutral-400 dark:text-neutral-500">.</span>
           </button>
           
           <div className="flex gap-3 sm:gap-6 items-center sm:border-l sm:border-neutral-200 sm:dark:border-white/10 sm:pl-6 shrink-0">
@@ -197,7 +197,7 @@ export default function Home() {
             </h1>
             
             <p className="text-base sm:text-lg md:text-xl text-neutral-600 dark:text-neutral-400 max-w-2xl text-center mt-6 mb-10 font-light leading-relaxed px-2">
-              epoQ is a specialized technical agency. Whether you need high-scale Web2 infrastructure, automated Python trading pipelines, or systems built close to the metal, we ship production-ready code.
+              Daemons Build is a specialized technical agency. Whether you need high-scale Web2 infrastructure, automated Python trading pipelines, or systems built close to the metal, we ship production-ready code.
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto pointer-events-auto px-4 sm:px-0">
@@ -342,12 +342,12 @@ export default function Home() {
                <div className="overflow-x-auto relative z-10 w-full">
                  <pre className="text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 font-mono">
                    <code>
-{`// epoQ Execution Model
+{`// Daemons Execution Model
 
 async function scaleStartup(idea) {
   try {
-    const architecture = await EpoQ.design(idea);
-    const mwp = await EpoQ.buildFast(architecture);
+    const architecture = await Daemons.design(idea);
+    const mwp = await Daemons.buildFast(architecture);
     
     return mwp.deploy({
       scale: "infinite",
@@ -441,7 +441,7 @@ async function scaleStartup(idea) {
           {/* Social Links & Copyright Bar */}
           <div className="w-full max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 mb-12 md:mb-20 relative z-20">
             <p className="text-neutral-500 dark:text-neutral-400 text-sm font-medium order-2 md:order-1 text-center md:text-left">
-              © {new Date().getFullYear()} epoQ dev. Engineered for scale.
+              © {new Date().getFullYear()} Daemons Build. Engineered for scale.
             </p>
             
             <div className="flex items-center gap-6 order-1 md:order-2">
@@ -467,8 +467,8 @@ async function scaleStartup(idea) {
             <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-1/2 bg-neutral-400/20 dark:bg-white/10 blur-[100px] rounded-full z-0"></div>
             
             {/* FIX: Relaxed leading-[0.75] to leading-[0.85] so the font's bounding box doesn't clip the descenders */}
-            <h2 className="text-[25vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 dark:text-white relative z-10 drop-shadow-sm dark:drop-shadow-[0_0_40px_rgba(255,255,255,0.2)]">
-              epoQ<span className="text-neutral-400 dark:text-neutral-600">.</span>
+            <h2 className="text-[18vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 dark:text-white relative z-10 drop-shadow-sm dark:drop-shadow-[0_0_40px_rgba(255,255,255,0.2)]">
+              Daemons<span className="text-neutral-400 dark:text-neutral-600">.</span>
             </h2>
           </div>
         </footer>
