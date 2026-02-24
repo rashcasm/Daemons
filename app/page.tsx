@@ -436,24 +436,18 @@ async function scaleStartup(idea) {
         </section>
 
         {/* Mega Footer */}
-        <footer className="relative pt-16 md:pt-24 border-t border-neutral-200 dark:border-white/10 overflow-hidden bg-neutral-50 dark:bg-black flex flex-col justify-between">
+        <footer className="relative pt-12 md:pt-24 border-t border-neutral-200 dark:border-white/10 overflow-hidden bg-neutral-50 dark:bg-black flex flex-col justify-between">
           
           {/* Social Links & Copyright Bar */}
-          <div className="w-full max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 mb-12 md:mb-20 relative z-20">
+          <div className="w-full max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6 mb-8 md:mb-20 relative z-20">
             <p className="text-neutral-500 dark:text-neutral-400 text-sm font-medium order-2 md:order-1 text-center md:text-left">
               © {new Date().getFullYear()} Daemons Build. Engineered for scale.
             </p>
             
             <div className="flex items-center gap-6 order-1 md:order-2">
-              {/* <Link href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors" aria-label="Twitter">
-                <Twitter className="w-5 h-5" />
-              </Link> */}
               <Link href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors" aria-label="LinkedIn">
                 <Linkedin className="w-5 h-5" />
               </Link>
-              {/* <Link href="https://github.com" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors" aria-label="GitHub">
-                <Github className="w-5 h-5" />
-              </Link> */}
               <Link href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-neutral-400 hover:text-neutral-900 dark:hover:text-white transition-colors" aria-label="Instagram">
                 <Instagram className="w-5 h-5" />
               </Link>
@@ -461,13 +455,12 @@ async function scaleStartup(idea) {
           </div>
 
           {/* Massive Glowing Text Block */}
-          {/* FIX: Changed overflow-hidden to overflow-visible and added pb-[5vw] to give tails room */}
-          <div className="w-full relative flex items-end justify-center pointer-events-none select-none overflow-visible mt-10 pb-[5vw]">
+            <div className="w-full relative flex items-end justify-center pointer-events-none select-none overflow-visible mt-10 pb-[10vw] md:pb-[5vw]">
             {/* Ambient glow behind the text */}
-            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-1/2 bg-neutral-400/20 dark:bg-white/10 blur-[100px] rounded-full z-0"></div>
+            <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-3/4 h-1/2 bg-neutral-400/20 dark:bg-white/10 blur-[80px] md:blur-[100px] rounded-full z-0"></div>
             
-            {/* FIX: Relaxed leading-[0.75] to leading-[0.85] so the font's bounding box doesn't clip the descenders */}
-            <h2 className="text-[18vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 dark:text-white relative z-10 drop-shadow-sm dark:drop-shadow-[0_0_40px_rgba(255,255,255,0.2)]">
+            {/* FIX: Cranked mobile up to 19.5vw for perfect edge-to-edge fit, keeping laptop at 18vw */}
+            <h2 className="text-[19.5vw] md:text-[18vw] leading-[0.85] font-bold tracking-tighter text-neutral-900 dark:text-white relative z-10 drop-shadow-sm dark:drop-shadow-[0_0_40px_rgba(255,255,255,0.2)] whitespace-nowrap">
               Daemons<span className="text-neutral-400 dark:text-neutral-600">.</span>
             </h2>
           </div>
